@@ -1,6 +1,6 @@
 # Denoising Autoencoder
 
-## Project Overview
+## Overview
 
 This project implements a denoising autoencoder capable of removing multiple types of noise from grayscale images. The model is trained to reconstruct clean images from noisy inputs corrupted by Gaussian and salt & pepper noise.
 
